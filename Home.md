@@ -28,7 +28,7 @@ For make it alive you have to install laravel, if you don't know how don't worry
     - sudo apt install php7.4 apache2 libapache2-mod-php7.4 mysql-server php7.4-mysql php7.4-mbstring php7.4-dom zip
     - udo service apache2 restart
 - then you have to install composer and move it:
-    - first you have to be in /var/www/html then go on <a href="https://getcomposer.org/download/">composer</a> website and do the 4th lines, after that move it with "sudo mv composer.phar /usr/local/bin/composer"
+    - first you have to be in /var/www/html then go on <a href="https://getcomposer.org/download/" target="_blank">composer</a> website and do the 4th lines, after that move it with "sudo mv composer.phar /usr/local/bin/composer"
 - then go in /etc/apache2/envvars for modify your user name:
     - export APACHE_RUN_USER=’user name’(in vagrant it's vagrant)
     - export APACHE_RUN_GROUP=’user name’(in vagrant it's vagrant)
