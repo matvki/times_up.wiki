@@ -58,9 +58,7 @@ then you have to :
 after that you have to create the database `times_up` and you have to change the line in your `.env`:
     `DB_DATABASE=vagrant`
 by
-    `DB_DATABASE=times_up`
-
-
+    `DB_DATABASE=it_time`
 
 If you have any problem go on the Laravel's library.
 
